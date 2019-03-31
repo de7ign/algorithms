@@ -9,7 +9,7 @@ Web App to Simulate step-by-step working of Algorithms, which will make user eas
 
 ## Contribute
 
-Please read [CONTRIBUTING.md](https://gist.github.com/PurpleBooth/b24679402957c63ec426) for details on how to contribute, and the process for submitting pull requests to us.
+Please read [CONTRIBUTING.md](https://github.com/nihalmurmu/Algorithms/blob/master/CONTRIBUTING.md) for details on how to contribute, and the process for submitting pull requests to us.
 
 ---
 
